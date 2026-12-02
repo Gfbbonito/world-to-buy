@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotações | W2B</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>WORLD TO BUY</h2>
+        <p class="subtitle">GLOBAL BUSINESS PLATFORM</p>
+
+        <nav>
+            <a href="documentos.html">Documentos</a>
+            <a href="index.html">Visão geral</a>
+            <a href="fornecedores.html">Fornecedores</a>
+            <a class="active" href="cotacoes.html">Cotações</a>
+            <a href="importacoes.html">Importações</a>
+            <a href="financeiro.html">Financeiro</a>
+            <a href="documentos.html">Documentos</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <header class="topbar">
+            <div>
+                <h1>Solicitações de cotação</h1>
+                <p>Solicite e acompanhe propostas comerciais.</p>
+            </div>
+        </header>
+
+        <section class="panel">
+            <h2>Nova solicitação</h2>
+
+            <form id="formCotacao">
+                <input id="produto" type="text"
+                    placeholder="Produto desejado" required>
+
+                <input id="quantidade" type="number"
+                    min="1" placeholder="Quantidade" required>
+
+                <select id="fornecedor" required>
+                    <option value="">Selecione um fornecedor</option>
+                </select>
+
+                <textarea id="detalhes"
+                    placeholder="Detalhes do pedido (opcional)"></textarea>
+
+                <button type="submit">Criar solicitação</button>
+            </form>
+        </section>
+
+        <section>
+            <h2 class="section-title">Minhas solicitações</h2>
+            <div id="listaCotacoes"></div>
+        </section>
+    </main>
+
+    <script src="js/cotacoes.js"></script>
+</body>
+</html>

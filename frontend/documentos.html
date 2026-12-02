@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentos | World to Buy</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+    <h2>WORLD TO BUY</h2>
+    <p class="subtitle">GLOBAL IMPORT PLATFORM</p>
+
+    <nav>
+        <a href="index.html">Visão geral</a>
+        <a href="fornecedores.html">Fornecedores</a>
+        <a href="cotacoes.html">Cotações</a>
+        <a href="importacoes.html">Importações</a>
+        <a href="financeiro.html">Financeiro</a>
+        <a href="documentos.html" class="active">Documentos</a>
+    </nav>
+</aside>
+
+<main class="content">
+    <header class="topbar">
+        <div>
+            <h1>Documentos</h1>
+            <p>Organize os documentos das suas importações.</p>
+        </div>
+        <div class="profile">Minha empresa</div>
+    </header>
+
+    <section class="panel">
+        <h2>Cadastrar documento</h2>
+
+        <form id="formDocumento">
+            <input id="nomeDocumento" type="text"
+                placeholder="Nome do documento" required>
+
+            <select id="tipoDocumento" required>
+                <option value="">Selecione o tipo</option>
+                <option>Commercial Invoice</option>
+                <option>Packing List</option>
+                <option>Comprovante de pagamento</option>
+                <option>Contrato</option>
+                <option>Documento de transporte</option>
+                <option>Outro</option>
+            </select>
+
+            <input id="importacaoDocumento" type="text"
+                placeholder="Produto ou importação relacionada" required>
+
+            <input id="arquivoDocumento" type="file"
+                accept=".pdf,.png,.jpg,.jpeg,.doc,.docx,.xls,.xlsx" required>
+
+            <button type="submit">Cadastrar documento</button>
+        </form>
+    </section>
+
+    <h2 class="section-title">Documentos cadastrados</h2>
+    <section id="listaDocumentos"></section>
+</main>
+
+<script src="js/documentos.js"></script>
+</body>
+</html>

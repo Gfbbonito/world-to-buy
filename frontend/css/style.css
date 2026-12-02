@@ -1,0 +1,280 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f9;
+    color: #17243a;
+}
+
+.sidebar {
+    position: fixed;
+    width: 250px;
+    height: 100vh;
+    background: #102b50;
+    color: white;
+    padding: 30px 20px;
+}
+
+.sidebar h2 {
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-size: 9px;
+    color: #a9bfd8;
+    margin: 8px 0 45px;
+    letter-spacing: 1px;
+}
+
+nav a {
+    display: block;
+    color: #cbd8e8;
+    text-decoration: none;
+    padding: 14px;
+    margin-bottom: 7px;
+    border-radius: 6px;
+}
+
+nav a:hover,
+nav a.active {
+    background: #21466f;
+    color: white;
+}
+
+.sidebar-footer {
+    position: absolute;
+    bottom: 25px;
+    color: #a9bfd8;
+    font-size: 12px;
+}
+
+.content {
+    margin-left: 250px;
+    padding: 35px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.topbar h1 {
+    font-size: 27px;
+}
+
+.topbar p {
+    color: #718096;
+    margin-top: 8px;
+}
+
+.profile {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 7px;
+}
+
+.welcome {
+    background: #174b7b;
+    color: white;
+    padding: 35px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.welcome h2 {
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    color: #d6e4f1;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card,
+.panel {
+    background: white;
+    padding: 24px;
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.03);
+}
+
+.stat-card span {
+    color: #718096;
+    font-size: 14px;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 32px;
+    margin: 18px 0 8px;
+}
+
+.stat-card small {
+    color: #8793a5;
+}
+
+.panel h2 {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.empty {
+    color: #8793a5;
+    padding: 20px 0;
+}
+
+@media (max-width: 900px) {
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar-footer {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+
+    .content {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+}
+
+.search-panel {
+    margin-bottom: 25px;
+}
+
+.search-panel input,
+.search-panel select {
+    padding: 13px;
+    margin: 12px 8px 12px 0;
+    border: 1px solid #dce2eb;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.supplier-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 15px;
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.03);
+}
+
+.supplier-card h3 {
+    margin-bottom: 12px;
+}
+
+.supplier-card p {
+    color: #718096;
+    margin-top: 8px;
+}
+
+.demo-tag {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 6px 10px;
+    background: #edf1f6;
+    color: #52647a;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+#formFornecedor {
+    display: grid;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+#formFornecedor input,
+#formFornecedor select,
+#formFornecedor textarea,
+#busca {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce2eb;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+#formFornecedor textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#formFornecedor button {
+    width: fit-content;
+}
+
+.section-title {
+    margin: 28px 0 18px;
+}
+
+.finance-total {
+    margin-top: 25px;
+    margin-bottom: 25px;
+    background: #102b50;
+    color: white;
+}
+
+.finance-total strong {
+    display: block;
+    font-size: 34px;
+    margin: 20px 0 10px;
+}
+
+.finance-total p {
+    color: #cbd8e8;
+    font-size: 13px;
+}
+
+#formFinanceiro {
+    display: grid;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+#formFinanceiro input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce2eb;
+    border-radius: 6px;
+    font-size: 14px;
+}

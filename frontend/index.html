@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fornecedores | W2B</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>WORLD TO BUY</h2>
+        <p class="subtitle">GLOBAL BUSINESS PLATFORM</p>
+
+        <nav>
+            <a href="documentos.html">Documentos</a>
+            <a href="index.html">Visão geral</a>
+            <a class="active" href="fornecedores.html">Fornecedores</a>
+            <a href="cotacoes.html">Cotações</a>
+            <a href="importacoes.html">Importações</a>
+            <a href="financeiro.html">Financeiro</a>
+            <a href="documentos.html">Documentos</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <header class="topbar">
+            <div>
+                <h1>Fornecedores</h1>
+                <p>Encontre e cadastre parceiros comerciais.</p>
+            </div>
+        </header>
+
+        <section class="panel">
+            <h2>Cadastrar fornecedor</h2>
+
+            <form id="formFornecedor">
+                <input id="nome" type="text"
+                    placeholder="Nome da empresa" required>
+
+                <select id="pais" required>
+                    <option value="">Selecione o país</option>
+                    <option>China</option>
+                    <option>Índia</option>
+                    <option>Coreia do Sul</option>
+                    <option>Japão</option>
+                    <option>Outro</option>
+                </select>
+
+                <input id="categoria" type="text"
+                    placeholder="Categoria de produtos" required>
+
+                <input id="email" type="email"
+                    placeholder="E-mail comercial" required>
+
+                <textarea id="descricao"
+                    placeholder="Descrição da empresa"></textarea>
+
+                <button type="submit">Cadastrar fornecedor</button>
+            </form>
+        </section>
+
+        <section class="panel search-panel">
+            <h2>Pesquisar fornecedores</h2>
+            <input id="busca" type="text"
+                placeholder="Pesquisar por nome ou categoria...">
+            <button type="button" id="btnPesquisar">Pesquisar</button>
+        </section>
+
+        <section>
+            <h2 class="section-title">Fornecedores cadastrados</h2>
+            <div id="lista"></div>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

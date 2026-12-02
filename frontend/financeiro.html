@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financeiro | W2B</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>WORLD TO BUY</h2>
+        <p class="subtitle">GLOBAL BUSINESS PLATFORM</p>
+
+        <nav>
+            <a href="documentos.html">Documentos</a>
+            <a href="index.html">Visão geral</a>
+            <a href="fornecedores.html">Fornecedores</a>
+            <a href="cotacoes.html">Cotações</a>
+            <a href="importacoes.html">Importações</a>
+            <a class="active" href="financeiro.html">Financeiro</a>
+            <a href="#">Documentos</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <header class="topbar">
+            <div>
+                <h1>Gestão financeira</h1>
+                <p>Controle os custos das suas importações.</p>
+            </div>
+        </header>
+
+        <section class="panel">
+            <h2>Registrar custos de importação</h2>
+
+            <form id="formFinanceiro">
+                <input id="produto" type="text"
+                    placeholder="Nome do produto" required>
+
+                <input id="valorProduto" type="number"
+                    min="0" step="0.01"
+                    placeholder="Valor dos produtos (R$)" required>
+
+                <input id="frete" type="number"
+                    min="0" step="0.01"
+                    placeholder="Frete internacional (R$)" required>
+
+                <input id="impostos" type="number"
+                    min="0" step="0.01"
+                    placeholder="Impostos estimados (R$)" required>
+
+                <input id="seguro" type="number"
+                    min="0" step="0.01"
+                    placeholder="Seguro (R$)" required>
+
+                <input id="outros" type="number"
+                    min="0" step="0.01"
+                    placeholder="Outras despesas (R$)" required>
+
+                <button type="submit">Registrar custos</button>
+            </form>
+        </section>
+
+        <section class="panel finance-total">
+            <h2>Custo total registrado</h2>
+            <strong id="totalGeral">R$ 0,00</strong>
+            <p>Somatório dos custos cadastrados nesta demonstração.</p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Histórico financeiro</h2>
+            <div id="listaFinanceira"></div>
+        </section>
+    </main>
+
+    <script src="js/financeiro.js"></script>
+</body>
+</html>

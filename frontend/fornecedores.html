@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fornecedores | W2B</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>WORLD TO BUY</h2>
+        <p class="subtitle">GLOBAL BUSINESS PLATFORM</p>
+
+        <nav>
+            <a href="index.html">Visão geral</a>
+            <a class="active" href="fornecedores.html">Fornecedores</a>
+            <a href="cotacoes.html">Cotações</a>
+            <a href="importacoes.html">Importações</a>
+            <a href="financeiro.html">Financeiro</a>
+            <a href="documentos.html">Documentos</a>
+        </nav>
+
+        <div class="sidebar-footer">W2B · 2026</div>
+    </aside>
+
+    <main class="content">
+        <header class="topbar">
+            <div>
+                <h1>Fornecedores</h1>
+                <p>Encontre parceiros comerciais internacionais.</p>
+            </div>
+        </header>
+
+        <section class="panel search-panel">
+            <h2>Pesquisar fornecedores</h2>
+
+            <input
+                type="text"
+                id="busca"
+                placeholder="Digite um produto ou fornecedor..."
+            >
+
+            <select id="pais">
+                <option value="">Todos os países</option>
+                <option value="China">China</option>
+                <option value="Índia">Índia</option>
+                <option value="Coreia do Sul">Coreia do Sul</option>
+            </select>
+
+            <button onclick="pesquisarFornecedores()">Pesquisar</button>
+        </section>
+
+        <section class="supplier-list" id="lista">
+            <article class="supplier-card" data-pais="China">
+                <h3>Fornecedor demonstrativo A</h3>
+                <p>País: China</p>
+                <p>Categoria: Eletrônicos</p>
+                <span class="demo-tag">Dado de demonstração</span>
+            </article>
+
+            <article class="supplier-card" data-pais="Índia">
+                <h3>Fornecedor demonstrativo B</h3>
+                <p>País: Índia</p>
+                <p>Categoria: Têxteis</p>
+                <span class="demo-tag">Dado de demonstração</span>
+            </article>
+
+            <article class="supplier-card" data-pais="Coreia do Sul">
+                <h3>Fornecedor demonstrativo C</h3>
+                <p>País: Coreia do Sul</p>
+                <p>Categoria: Tecnologia</p>
+                <span class="demo-tag">Dado de demonstração</span>
+            </article>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
